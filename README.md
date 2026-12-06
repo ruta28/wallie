@@ -1,4 +1,4 @@
-# Wallie --- Personal Finance, Made Personal
+# Wallie - Personal Finance, Made Personal
 
 Wallie is a simple, colourful personal finance tracker built to make
 everyday money management feel less intimidating.
